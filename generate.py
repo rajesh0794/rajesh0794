@@ -15,10 +15,10 @@ import os, sys
 
 # ---- CONFIG ---------------------------------------------------------------
 NAME     = "Rajesh"
-HANDLE   = "@rajesh6490"
+HANDLE   = "@rajesh0794"
 PRONOUNS = "he/him"
 SUBTITLE = "android builder · shipping in public"   # keep it one line
-CHIPS    = ["DEV", "ANDROID", "AI"]
+CHIPS    = ["DEV", "ANDROID", "WEB"]
 COMMIT   = '~ $ git commit -m "keep shipping"'
 # ---------------------------------------------------------------------------
 

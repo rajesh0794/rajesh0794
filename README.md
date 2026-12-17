@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="rajesh6490 — Rajesh (he/him) · android builder" width="100%" />
+  <img src="./assets/header.svg" alt="rajesh0794 — Rajesh (he/him) · android builder" width="100%" />
 </div>
 
 <br />
@@ -13,25 +13,32 @@ learning, unlearning, and understanding life
 one day at a time.
 ──────────────────────────────────────────────────
 ```
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `// interests`
+
+`These years won’t come back. So fuck the unnecessary drama, fuck the overthinking - I’m going to live my college life. `
+
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `// stack`
 
-`Kotlin` &nbsp;`Jetpack Compose` &nbsp;`Java` &nbsp;·&nbsp; `Android` &nbsp;`SQL` &nbsp;·&nbsp; `n8n` &nbsp;`Automation` &nbsp;·&nbsp; `LLMs / AI`
+`Kotlin`   `Jetpack Compose`   `Rest`   `Java Full Stack`   `Android`   `SQL`   `Blockchain`   `n8n`   `Automation`   `LLMs / AI`   `Backend Development`
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `// building`
 
-**Krishi AI** — an agriculture-focused Android app covering crop recommendations, market prices, disease detection, and government schemes.
+** Nothing ** — Not Interest in Everything Need to start Work and Complete it as well best!
 <br />
-<sub>`Kotlin` · `Jetpack Compose` · `Android`</sub>
+<!-- <sub>`Kotlin` · `Jetpack Compose` · `Android`</sub> -->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `// off the keyboard`
 
-`Hackathons` &nbsp;·&nbsp; `Agri-Tech` &nbsp;·&nbsp; `Automation`
+`Hackathons`
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 <!-- FIND ME (uncomment to show)
@@ -39,7 +46,7 @@ one day at a time.
 
 <div align="center">
 
-**[ github ](https://github.com/rajesh6490)**
+**[ github ](https://github.com/rajesh0794)**
 
 </div>
 
@@ -50,6 +57,6 @@ one day at a time.
 
 <!-- OPTIONAL — monochrome contribution stats (uncomment to show)
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rajesh6490&show_icons=true&hide_border=true&title_color=111111&icon_color=111111&text_color=555555&bg_color=ededed" width="58%" alt="" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rajesh0794&show_icons=true&hide_border=true&title_color=111111&icon_color=111111&text_color=555555&bg_color=ededed" width="58%" alt="" />
 </div>
 -->

@@ -2,21 +2,21 @@
 
 Your profile README lives in a **special repo named exactly after your username**.
 
-1. Create a new **public** repo named `rajesh6490` (must match your username exactly).
+1. Create a new **public** repo named `rajesh0794` (must match your username exactly).
 2. Copy `README.md` and the `assets/` folder into the repo root.
    - `generate.py` and this `SETUP.md` are optional — you can leave them out or keep them in; they don't affect what renders.
 3. Commit and push to the default branch.
-4. Open <https://github.com/rajesh6490> — the README now renders at the top of your profile.
+4. Open <https://github.com/rajesh0794> — the README now renders at the top of your profile.
 
 ```bash
 # from inside this github-profile/ folder:
-gh repo create rajesh6490 --public --source=. --remote=origin --push
+gh repo create rajesh0794 --public --source=. --remote=origin --push
 # (or make the repo on github.com, then copy README.md + assets/ into it and push)
 ```
 
 ## Links (already wired in)
 
-- **GitHub** — `https://github.com/rajesh6490`
+- **GitHub** — `https://github.com/rajesh0794`
 
 Add LinkedIn, email, or a portfolio link back into the README's `// find me` section
 whenever you have them ready.
