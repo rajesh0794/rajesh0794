@@ -20,7 +20,7 @@ one day at a time.
 
 ### `// interests`
 
-`Backend Engineering` · `Android Development` · `System Design` · `Microservices` · `AI & Automation`
+`Backend Engineering` · `Android Development` · `System Design` · `Microservices` 
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -40,7 +40,7 @@ Enterprise procurement, automated workflows and role-based management.
 **Krishi-AI — Smart Agriculture Intelligence Platform**  
 AI-powered crop disease detection, soil diagnostics and agricultural intelligence.
 
-[ Live ↗ ](https://krishi-ai9.vercel.app/)
+[ Live ↗ ](https://krishi-ai9.vercel.app/)· [ GitHub ↗ ](https://github.com/rajesh0794/Krishi-Ai-Web)
 
 **Smart-Edu — AI-Powered School Management System**  
 Intelligent academic management and predictive student analytics.
@@ -49,7 +49,7 @@ Intelligent academic management and predictive student analytics.
 
 ### `// portfolio`
 
-[ demonnx.vercel.app ↗ ](https://demonnx.vercel.app/)
+[ rajesh_portfolio ↗ ](https://demonnx.vercel.app/)
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
